@@ -21,6 +21,7 @@ Let's show you how to select and modify code with our API
 
 ### In
 在a中测试
+在b中测试
 ```javascript
 const a = 1;
 const b = 2;
